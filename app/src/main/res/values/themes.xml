@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.PttWalkie" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#14181C</item>
+        <item name="android:statusBarColor">#14181C</item>
+        <item name="android:navigationBarColor">#14181C</item>
+    </style>
+</resources>
